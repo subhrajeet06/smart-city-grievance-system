@@ -1,0 +1,64 @@
+# ──────────────────────────────────────────────────────────────────────
+# Smart City Grievance System - Git Ignore
+# ──────────────────────────────────────────────────────────────────────
+
+# Credentials & Secrets (CRITICAL)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+
+# Java / Maven (Backend)
+backend/target/
+backend/*.jar
+backend/*.war
+backend/*.ear
+backend/flatPlatform/
+backend/bin/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/dependency-reduced-pom.xml
+
+# Node / React (Frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.cache/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.eslintcache
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swo
+*.swp
+*.orig
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.docker/
